@@ -1,0 +1,5 @@
+model,calibration,threshold
+boost,raw,0.16694507533312228
+scorecard,isotonic,0.14545454545454545
+lda,isotonic,0.2
+no_age,raw,0.17722547830946236

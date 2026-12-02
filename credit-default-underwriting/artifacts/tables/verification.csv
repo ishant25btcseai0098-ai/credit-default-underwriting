@@ -1,0 +1,6 @@
+check,observed,expected,within_tolerance
+rows,150000.0,150000.0,True
+predictors,10.0,10.0,True
+default_rate,0.06684,0.0668,True
+missing_income,0.19820666666666667,0.198,True
+missing_dependents,0.02616,0.026,True

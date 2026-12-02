@@ -1,0 +1,7 @@
+# Dashboard dependencies.
+# Reuse the project's pinned stack (pandas, sklearn, lightgbm, shap, joblib, ...)
+# and add only what the Streamlit app needs on top of it.
+-r ../requirements.txt
+
+streamlit==1.68.0
+plotly==6.9.0

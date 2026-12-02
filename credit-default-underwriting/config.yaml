@@ -1,0 +1,14 @@
+seed: 42
+train: 0.6
+validation: 0.2
+test: 0.2
+cost: {approve_default: 5, decline_good: 1}
+cost_sweep: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+bootstrap: 1000
+# Interpretable champion, fixed a priori: an L2 logistic-regression scorecard (see README).
+interpretable: LR-scorecard
+# Random-search candidates per model (each candidate is scored with 5-fold CV on train only).
+search: {LR: 20, LR-scorecard: 20, RF: 8, LightGBM: 24}
+raw: data/raw/cs-training.csv
+artifacts: artifacts
+reports: reports

@@ -1,0 +1,107 @@
+{
+  "interpretable": "LR-scorecard",
+  "test": [
+    {
+      "model": "boost",
+      "calibration": "raw",
+      "threshold": 0.16694507533312228,
+      "approval": 0.8959,
+      "cost": 0.21206666666666665,
+      "decision_accuracy": 0.9044666666666666,
+      "ECE": 0.0028832271949944125,
+      "ROC": 0.8660328549941453,
+      "Gini": 0.7320657099882906,
+      "KS": 0.5788897999687334,
+      "AP": 0.40457673009144224,
+      "LogLoss": 0.17750710249783708,
+      "Brier": 0.04895821685108208,
+      "AP_deployed": 0.40457673009144224,
+      "ROC_deployed": 0.8660328549941453,
+      "raw_distinct_scores": 26997,
+      "deployed_distinct_scores": 26997
+    },
+    {
+      "model": "scorecard",
+      "calibration": "isotonic",
+      "threshold": 0.14545454545454545,
+      "approval": 0.8920333333333333,
+      "cost": 0.22053333333333333,
+      "decision_accuracy": 0.8990666666666667,
+      "ECE": 0.002138636438553754,
+      "ROC": 0.8563420970702373,
+      "Gini": 0.7126841941404747,
+      "KS": 0.5474132137062238,
+      "AP": 0.3914017207678667,
+      "LogLoss": 0.18595600792695402,
+      "Brier": 0.0498523824191611,
+      "AP_deployed": 0.3693756455738706,
+      "ROC_deployed": 0.855402572333232,
+      "raw_distinct_scores": 29814,
+      "deployed_distinct_scores": 112
+    },
+    {
+      "model": "lda",
+      "calibration": "isotonic",
+      "threshold": 0.2,
+      "approval": 0.8867666666666667,
+      "cost": 0.2208,
+      "decision_accuracy": 0.8954666666666666,
+      "ECE": 0.001488285871759264,
+      "ROC": 0.8589705589571347,
+      "Gini": 0.7179411179142694,
+      "KS": 0.5594284515537375,
+      "AP": 0.387954189456481,
+      "LogLoss": 0.18765000420002534,
+      "Brier": 0.04990357532784907,
+      "AP_deployed": 0.36234135066332235,
+      "ROC_deployed": 0.8568774081941066,
+      "raw_distinct_scores": 29950,
+      "deployed_distinct_scores": 92
+    },
+    {
+      "model": "no_age",
+      "calibration": "raw",
+      "threshold": 0.17722547830946236,
+      "approval": 0.9031,
+      "cost": 0.21446666666666667,
+      "decision_accuracy": 0.9084666666666666,
+      "ECE": 0.0017834253017927314,
+      "ROC": 0.8618525395744431,
+      "Gini": 0.7237050791488862,
+      "KS": 0.5658260136406618,
+      "AP": 0.39929624067154096,
+      "LogLoss": 0.1788002281994353,
+      "Brier": 0.04916055556077924,
+      "AP_deployed": 0.39929624067154096,
+      "ROC_deployed": 0.8618525395744431,
+      "raw_distinct_scores": 24130,
+      "deployed_distinct_scores": 24130
+    }
+  ],
+  "baseline": {
+    "approve_all": 0.3341666666666666,
+    "reject_all": 0.9331666666666667
+  },
+  "policy": [
+    {
+      "model": "boost",
+      "calibration": "raw",
+      "threshold": 0.16694507533312228
+    },
+    {
+      "model": "scorecard",
+      "calibration": "isotonic",
+      "threshold": 0.14545454545454545
+    },
+    {
+      "model": "lda",
+      "calibration": "isotonic",
+      "threshold": 0.2
+    },
+    {
+      "model": "no_age",
+      "calibration": "raw",
+      "threshold": 0.17722547830946236
+    }
+  ]
+}

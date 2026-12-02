@@ -1,0 +1,14 @@
+data/raw/*
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Never commit credentials or local secrets.
+**/.streamlit/secrets.toml
+.env
+.env.*
+
+# OS / editor noise.
+.DS_Store
+*.log

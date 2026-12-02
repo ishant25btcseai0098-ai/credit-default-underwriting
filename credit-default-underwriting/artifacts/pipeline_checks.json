@@ -1,0 +1,9 @@
+{
+  "train_rows": 90000,
+  "fit_rows": 90000,
+  "features": 16,
+  "scorecard_features": 12,
+  "monotone_constraints_aligned": true,
+  "nan_count": 0,
+  "max_repeat_difference": 0.0
+}

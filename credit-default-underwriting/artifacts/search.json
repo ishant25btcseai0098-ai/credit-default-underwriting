@@ -1,0 +1,114 @@
+{
+  "LR": {
+    "space": {
+      "model__C": "log-uniform 1e-4 to 1e2"
+    },
+    "budget": 20,
+    "folds": 5,
+    "seconds": 36.06395389099998,
+    "best": {
+      "model__C": 0.40428727350273336
+    },
+    "selected_by": "LogLoss",
+    "best_cv_AP": 0.3813214678507795,
+    "best_cv_LogLoss": 0.18185647672184396
+  },
+  "LR-scorecard": {
+    "space": {
+      "model__C": "log-uniform 1e-4 to 1e2"
+    },
+    "budget": 20,
+    "folds": 5,
+    "seconds": 26.170176572000003,
+    "best": {
+      "model__C": 0.039054412752107935
+    },
+    "selected_by": "LogLoss",
+    "best_cv_AP": 0.380527598744711,
+    "best_cv_LogLoss": 0.18448315107703164
+  },
+  "RF": {
+    "space": {
+      "model__n_estimators": [
+        40,
+        80
+      ],
+      "model__max_depth": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "model__min_samples_leaf": [
+        20,
+        35,
+        50,
+        90
+      ]
+    },
+    "budget": 8,
+    "folds": 5,
+    "seconds": 253.00748747,
+    "best": {
+      "model__n_estimators": 80,
+      "model__min_samples_leaf": 20,
+      "model__max_depth": 10
+    },
+    "selected_by": "AP",
+    "best_cv_AP": 0.39432345882722475,
+    "best_cv_LogLoss": 0.1787455803262325
+  },
+  "LightGBM": {
+    "space": {
+      "model__num_leaves": [
+        7,
+        15,
+        31,
+        63
+      ],
+      "model__learning_rate": [
+        0.03,
+        0.05,
+        0.07,
+        0.1
+      ],
+      "model__n_estimators": [
+        80,
+        120,
+        200,
+        300
+      ],
+      "model__min_child_samples": [
+        40,
+        80,
+        160,
+        320
+      ],
+      "model__reg_lambda": [
+        0,
+        1,
+        5,
+        20
+      ],
+      "model__colsample_bytree": [
+        0.6,
+        0.8,
+        1.0
+      ]
+    },
+    "budget": 24,
+    "folds": 5,
+    "seconds": 170.85076592300004,
+    "best": {
+      "model__reg_lambda": 5,
+      "model__num_leaves": 31,
+      "model__n_estimators": 80,
+      "model__min_child_samples": 80,
+      "model__learning_rate": 0.05,
+      "model__colsample_bytree": 0.6
+    },
+    "selected_by": "AP",
+    "best_cv_AP": 0.3975586417742297,
+    "best_cv_LogLoss": 0.1782368025748337
+  }
+}

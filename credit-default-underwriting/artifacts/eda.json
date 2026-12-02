@@ -1,0 +1,12 @@
+{
+  "late30": 160,
+  "late60": 160,
+  "late90": 160,
+  "age_zero": 0,
+  "util_max": 50708.0,
+  "util_over_1000": 106,
+  "debt_median_missing": 1183.5,
+  "debt_median_observed": 0.29685855,
+  "pd_missing_income": 0.05445155495677557,
+  "pd_known_income": 0.0699027512259995
+}

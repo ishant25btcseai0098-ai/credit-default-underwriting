@@ -1,0 +1,4 @@
+example,id,PD,decline,thin
+decline,94083,0.8047541503587546,True,False
+approve,11450,0.005979631675529694,False,False
+thin_borderline,96883,0.16719938945440546,True,True
